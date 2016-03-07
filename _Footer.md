@@ -1,1 +1,1 @@
-watchfile.js - watches a file in JS
+[watchfile.js](https://github.com/rndme/watchfile/) - watches a file in JS
